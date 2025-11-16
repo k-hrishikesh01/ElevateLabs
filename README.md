@@ -5,7 +5,21 @@ Objective: Learn to discover open ports on devices in your local network to unde
 network exposure.
 
 Tools:  Nmap (free), Wireshark (optional)
- 
+  nmap -sS 172.26.3.121/24
+Starting Nmap 7.95 ( https://nmap.org ) at 2025-11-16 23:28 IST
+Nmap scan report for 172.26.3.121
+Host is up (0.0000070s latency).
+All 1000 scanned ports on 172.26.3.121 are in ignored states.
+Not shown: 1000 closed tcp ports (reset)
+
+Nmap done: 256 IP addresses (1 host up) scanned in 11.04 seconds
+
+┌──(kali㉿AsusTUFA15)-[/mnt/c/Users/K HRISHIKESH]
+└─$ nmap -sS 172.26.15.255/24
+Starting Nmap 7.95 ( https://nmap.org ) at 2025-11-16 23:29 IST
+Nmap done: 256 IP addresses (0 hosts up) scanned in 10.72 seconds
+
+
  Interview Questions:
 1. **What is an open port?**
    An open port is like an unlocked door on a computer. A program behind that port is actively listening for connections. If nothing is listening, it's closed. If something is blocking it, it’s filtered.
